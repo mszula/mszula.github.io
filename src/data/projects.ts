@@ -10,7 +10,8 @@ export interface Project {
   name: string;
   blurb: string;
   tags: string[];
-  repo: string;
+  /** Source link — left out when the repo is private. */
+  repo?: string;
   /** Optional live demo / guide link. */
   demo?: { label: string; href: string };
   /** Screenshot for featured projects. */
@@ -53,6 +54,22 @@ export const projects: Project[] = [
       alt: 'A scene from the Wacki point-and-click adventure game',
     },
     accent: '--c-coral',
+    featured: true,
+  },
+  {
+    name: 'oel-pompowacze',
+    blurb:
+      'A 1983 Commodore 64 oil-tycoon game, ported 1:1 from its original BASIC ' +
+      'listing to the browser. Drill, pump and sabotage your rivals — on one ' +
+      "screen or online with friends. There's even a retro mode with the " +
+      'original C64 screens.',
+    tags: ['TypeScript', 'Cloudflare Workers', 'Multiplayer'],
+    demo: { label: 'Play at oelgame.com', href: 'https://oelgame.com/' },
+    image: {
+      src: '/images/oel-pompowacze.png',
+      alt: 'Oel Pumpers mid-game: the board of oil fields and companies, a buy panel, the oil-price chart and the player ranking',
+    },
+    accent: '--c-purple',
     featured: true,
   },
   {

@@ -34,6 +34,8 @@ Featured projects show an image from `public/images/`. To refresh them:
 - **wacki** — pulled from the repo: `public/images/wacki.png`
 - **visual-sorting** — a screenshot of the live demo at
   <https://mszula.github.io/visual-sorting/>
+- **oel-pompowacze** — a screenshot of the live game at <https://oelgame.com/>
+  (dark theme, mid-game)
 
 Drop a new PNG in `public/images/` and point the `image.src` field in
 `projects.ts` at it.
