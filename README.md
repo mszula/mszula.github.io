@@ -36,8 +36,10 @@ Featured projects show an image from `public/images/`. To refresh them:
   <https://mszula.github.io/visual-sorting/>
 - **oel-pompowacze** — a screenshot of the live game at <https://oelgame.com/>
   (dark theme, mid-game)
+- **gearhead-garage** — copied from the game's repo:
+  `site/assets/screens/auction.webp`
 
-Drop a new PNG in `public/images/` and point the `image.src` field in
+Drop a new PNG or WebP in `public/images/` and point the `image.src` field in
 `projects.ts` at it.
 
 ## Deploy

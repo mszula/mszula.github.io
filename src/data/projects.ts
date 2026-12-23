@@ -73,6 +73,23 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: 'gearhead-garage',
+    blurb:
+      'A 1999 car-repair game, brought back to life with an engine rebuilt ' +
+      'from scratch in C++ and SDL2 — original bugs included. Win an old ' +
+      'pickup at the auction, take it apart, swap what is broken. Runs on ' +
+      'desktop and right in your browser.',
+    tags: ['C++', 'SDL2', 'WebAssembly', 'Reverse engineering'],
+    repo: 'https://github.com/mszula/gearhead-garage',
+    demo: { label: 'Play in the browser', href: 'https://gearhead.dx9.eu/play/' },
+    image: {
+      src: '/images/gearhead-garage.webp',
+      alt: 'The Gearhead Garage auction: a yellow pickup on the ramp, rows of empty chairs and the current bid',
+    },
+    accent: '--c-blue',
+    featured: true,
+  },
+  {
     name: 'crypt3-md5',
     blurb:
       "glibc's crypt(3) MD5 password scheme, faithfully reimplemented in " +
