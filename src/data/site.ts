@@ -15,6 +15,8 @@ export const site = {
     'from-scratch remake of a 1998 adventure game, and assorted low-level ' +
     'rabbit holes.',
   url: 'https://mszula.github.io',
+  /** Where the projects live: the games and tools, to play and use. */
+  projectsHome: { label: 'dx9.eu', href: 'https://dx9.eu/' },
   socials: [
     { label: 'GitHub', handle: '@mszula', href: 'https://github.com/mszula', icon: 'github' },
     {
